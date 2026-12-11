@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10",
- "prices_as_of": "2026-12-09T20:06:35+0000",
+ "generated": "2026-12-11",
+ "prices_as_of": "2026-12-10T20:05:21+0000",
  "source": "TCGplayer market prices via TCGCSV",
  "games": {
   "pokemon": {
@@ -13,7 +13,7 @@
   },
   "yugioh": {
    "sets": 76,
-   "products": 158
+   "products": 159
   },
   "lorcana": {
    "sets": 15,
