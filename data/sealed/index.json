@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11",
- "prices_as_of": "2026-12-10T20:05:21+0000",
+ "generated": "2026-12-12",
+ "prices_as_of": "2026-12-11T20:06:12+0000",
  "source": "TCGplayer market prices via TCGCSV",
  "games": {
   "pokemon": {
    "sets": 43,
-   "products": 989
+   "products": 985
   },
   "mtg": {
    "sets": 57,
-   "products": 369
+   "products": 368
   },
   "yugioh": {
    "sets": 76,
@@ -45,7 +45,7 @@
   },
   "gundam": {
    "sets": 8,
-   "products": 25
+   "products": 24
   },
   "unionarena": {
    "sets": 36,
@@ -53,7 +53,7 @@
   },
   "weiss": {
    "sets": 57,
-   "products": 106
+   "products": 107
   }
  }
 }
