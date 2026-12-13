@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12",
- "prices_as_of": "2026-12-11T20:06:12+0000",
+ "generated": "2026-12-13",
+ "prices_as_of": "2026-12-12T20:06:23+0000",
  "source": "TCGplayer market prices via TCGCSV",
  "games": {
   "pokemon": {
@@ -9,7 +9,7 @@
   },
   "mtg": {
    "sets": 57,
-   "products": 368
+   "products": 369
   },
   "yugioh": {
    "sets": 76,
@@ -17,7 +17,7 @@
   },
   "lorcana": {
    "sets": 15,
-   "products": 75
+   "products": 74
   },
   "onepiece": {
    "sets": 24,
@@ -33,15 +33,15 @@
   },
   "fab": {
    "sets": 22,
-   "products": 59
+   "products": 58
   },
   "digimon": {
    "sets": 35,
-   "products": 98
+   "products": 97
   },
   "dbs": {
    "sets": 16,
-   "products": 48
+   "products": 47
   },
   "gundam": {
    "sets": 8,
