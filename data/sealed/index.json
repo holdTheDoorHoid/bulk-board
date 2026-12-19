@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18",
- "prices_as_of": "2026-12-17T20:04:39+0000",
+ "generated": "2026-12-19",
+ "prices_as_of": "2026-12-18T20:04:47+0000",
  "source": "TCGplayer market prices via TCGCSV",
  "games": {
   "pokemon": {
@@ -41,7 +41,7 @@
   },
   "dbs": {
    "sets": 16,
-   "products": 47
+   "products": 49
   },
   "gundam": {
    "sets": 8,
