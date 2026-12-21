@@ -2,18 +2,18 @@
  "buyers": {
   "tcgbulk-316collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "6agames": {
    "mode": "manual"
   },
   "tcgbulk-ads-collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-aether-rift": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "amazingmtg": {
    "fingerprint": [
@@ -24,19 +24,19 @@
     "$5.00",
     "$50.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-arcadiacardz": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-argonbreaks": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-arminius": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-atxtreasurechest": {
    "mode": "api",
@@ -44,30 +44,30 @@
   },
   "tcgbulk-avelde-gaming": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "bearsdencollectibles": {
    "fingerprint": [
     "$0.00",
     "$200.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-beardedblue-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-bigfurncollectables": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-billgunzgaming": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-bingo-bango-bingo": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "blackknightgames": {
    "fingerprint": [
@@ -79,7 +79,7 @@
     "$500.00",
     "$500.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-blacklotusgo": {
    "mode": "api",
@@ -91,11 +91,11 @@
   },
   "tcgbulk-bosscollects": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-brave-little-tailor-llc": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "bruteforcemtg": {
    "fingerprint": [
@@ -106,11 +106,12 @@
     "$8.00",
     "$8.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-15",
+   "fetch_error": "2026-12-21: no prices visible without a full browser"
   },
   "tcgbulk-bulkbuyersnl": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "bulkx": {
    "fingerprint": [
@@ -128,15 +129,55 @@
     "$750.00",
     "$8.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-15",
+   "changed_on": "2026-12-21",
+   "new_fingerprint": [
+    "$0.00",
+    "$0.01",
+    "$0.03",
+    "$0.06",
+    "$0.06",
+    "$0.70",
+    "$0.70",
+    "$27.00",
+    "$60.00",
+    "$60.00",
+    "$700.00",
+    "$700.00",
+    "$8.00"
+   ],
+   "diff": {
+    "added": [
+     "$0.06",
+     "$0.06",
+     "$0.70",
+     "$0.70",
+     "$27.00",
+     "$60.00",
+     "$60.00",
+     "$700.00",
+     "$700.00"
+    ],
+    "removed": [
+     "$0.07",
+     "$0.07",
+     "$0.75",
+     "$0.75",
+     "$30.00",
+     "$65.00",
+     "$65.00",
+     "$750.00",
+     "$750.00"
+    ]
+   }
   },
   "tcgbulk-bunky-collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-c5collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "capefeargames": {
    "fingerprint": [
@@ -326,11 +367,11 @@
   },
   "tcgbulk-cape-fear-games": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-card-attack": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "cardbuyers": {
    "fingerprint": [
@@ -359,7 +400,7 @@
     "$75.00",
     "$8.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "cardcaverntradingcards": {
    "mode": "manual"
@@ -372,17 +413,17 @@
     "$25.00",
     "$25.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-card-society-shop": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "cardthrone": {
    "fingerprint": [
     "$0.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "cardtitan": {
    "fingerprint": [
@@ -398,15 +439,15 @@
     "$2.00",
     "$2.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-cardboard-james": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-cardcore-games": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "cardcosmos": {
    "fingerprint": [
@@ -443,7 +484,7 @@
     "€500.00"
    ],
    "last_confirmed": "2026-11-09",
-   "changed_on": "2026-12-15",
+   "changed_on": "2026-12-21",
    "new_fingerprint": [
     "€0.05",
     "€0.10",
@@ -461,6 +502,7 @@
     "€3.00",
     "€3.00",
     "€4.90",
+    "€5.00",
     "€5.00",
     "€5.00",
     "€5.00",
@@ -494,7 +536,6 @@
      "€110.00",
      "€20.00",
      "€20.00",
-     "€5.00",
      "€500.00",
      "€500.00",
      "€500.00",
@@ -504,29 +545,29 @@
   },
   "tcgbulk-carddogtcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "cardinvestor": {
    "fingerprint": [
     "€0.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-cardoverflow": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-carycards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-cattrainertcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-ccgcastle-llc": {
    "mode": "api",
-   "last_confirmed": "2026-11-24"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-celebis-pantry": {
    "mode": "api",
@@ -534,7 +575,7 @@
   },
   "tcgbulk-champtcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "chaoticfactory": {
    "fingerprint": [
@@ -546,15 +587,30 @@
     "$50.00",
     "$99.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-15",
+   "changed_on": "2026-12-21",
+   "new_fingerprint": [
+    "$10.00",
+    "$100.00",
+    "$100.00",
+    "$20.00",
+    "$50.00"
+   ],
+   "diff": {
+    "added": [],
+    "removed": [
+     "$300.00",
+     "$99.00"
+    ]
+   }
   },
   "tcgbulk-chilis-chill-store": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-cjcardcorner": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "collectorscache": {
    "fingerprint": [
@@ -650,11 +706,11 @@
   },
   "tcgbulk-collectors-oasis": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-collectors-cabal": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "collectorsemporium": {
    "fingerprint": [
@@ -674,7 +730,7 @@
     "$8.00",
     "$80.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "coolstuffinc": {
    "fingerprint": [
@@ -695,11 +751,11 @@
     "$8.00"
    ],
    "last_confirmed": "2026-11-24",
-   "fetch_error": "2026-12-15: no prices visible without a full browser"
+   "fetch_error": "2026-12-21: no prices visible without a full browser"
   },
   "tcgbulk-coolstuffinc": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-crucible-games": {
    "mode": "api",
@@ -751,11 +807,11 @@
   },
   "tcgbulk-cuboneclubber": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-dadketchum": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "darkfoxtcg": {
    "fingerprint": [
@@ -802,19 +858,19 @@
     "$2.00",
     "$3.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-davids-pokeemporium": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-dotcard": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-dragons-pride-gaming": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "drawforturn": {
    "fingerprint": [
@@ -883,11 +939,11 @@
   },
   "tcgbulk-dynamic-card-collectors": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-epic-card-hub": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "epiclootllc": {
    "fingerprint": [
@@ -921,35 +977,35 @@
     "$7.00",
     "$8.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-equality3d": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-errant": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-brandon": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-ezecards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-final-cut-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-five-star-deals": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-forbidden-forest-games": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-fortyfourcards": {
    "mode": "api",
@@ -957,19 +1013,19 @@
   },
   "tcgbulk-found-forged": {
    "mode": "api",
-   "last_confirmed": "2026-12-01"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-four-knights": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-foxboxtcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-free4all2012": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "fullgripgames": {
    "fingerprint": [
@@ -1118,7 +1174,7 @@
     "$6.50",
     "$6.50"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "gamekeeperonline": {
    "fingerprint": [
@@ -1129,30 +1185,30 @@
     "$3.00",
     "$5.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-gamelockholmes": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-gathering-greatness": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "geekoasis": {
    "mode": "manual"
   },
   "tcgbulk-geek-oasis": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-gengar-gang": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-goblingamesnj": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "graygauntletgames": {
    "fingerprint": [
@@ -1217,23 +1273,23 @@
     "$500.00"
    ],
    "last_confirmed": "2026-11-24",
-   "fetch_error": "2026-12-15: HTTPError: HTTP Error 404: Not Found"
+   "fetch_error": "2026-12-21: HTTPError: HTTP Error 404: Not Found"
   },
   "tcgbulk-gray-gauntlet-games": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-happynerdshop": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-hayantcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-hivetcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-hubtcg": {
    "mode": "api",
@@ -1241,7 +1297,7 @@
   },
   "tcgbulk-hydelord-llc": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "ibuy": {
    "fingerprint": [
@@ -1279,7 +1335,7 @@
     "$7.50",
     "$7.50"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-jades-treasure-trove": {
    "mode": "api",
@@ -1287,47 +1343,47 @@
   },
   "tcgbulk-jaxtradingcards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-jdpullstcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-jahos-pocket-shop": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-jss-collectables": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-juliebrix": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-just-b-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-kn-gaming-llc": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-kaboda-collectables": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-kaiges-collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-kens-card-shop": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-kerber": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "knightanddaygames": {
    "fingerprint": [
@@ -1388,7 +1444,7 @@
     "$8.00",
     "$8.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "krukcards": {
    "fingerprint": [
@@ -1618,37 +1674,37 @@
     "$9000.00",
     "$96.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-laskopyre": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-legendarytriocollectables": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-ludicrous-loot": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-lunat1c": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-luxury-games": {
    "mode": "api",
-   "last_confirmed": "2026-12-08"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-m2m-collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "magicomens": {
    "fingerprint": [
     "€0.05"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "manamarket": {
    "fingerprint": [
@@ -1736,7 +1792,7 @@
   },
   "tcgbulk-mannyyuki": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "metatcg": {
    "fingerprint": [
@@ -1784,36 +1840,36 @@
     "$750.00",
     "$750.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-midcardz": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-midmofinds": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-miguelitooooh": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "monsterandshield": {},
   "tcgbulk-red-panda": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-ncclv": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-newport-gaming": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-noguilt": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "nutmeggames": {
    "fingerprint": [
@@ -1843,7 +1899,8 @@
      "$30.00",
      "$30.00"
     ]
-   }
+   },
+   "fetch_error": "2026-12-21: no prices visible without a full browser"
   },
   "obiex": {
    "fingerprint": [
@@ -1895,11 +1952,11 @@
   },
   "tcgbulk-ohtikarp": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-oneshots": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "otakumart": {
    "fingerprint": [
@@ -1965,11 +2022,35 @@
     "$0.75",
     "$1.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-15",
+   "changed_on": "2026-12-21",
+   "new_fingerprint": [
+    "$0.00",
+    "$0.00",
+    "$0.01",
+    "$0.01",
+    "$0.01",
+    "$0.02",
+    "$0.02",
+    "$0.03",
+    "$0.03",
+    "$0.03",
+    "$0.04",
+    "$0.50",
+    "$0.70",
+    "$0.75",
+    "$1.00"
+   ],
+   "diff": {
+    "added": [
+     "$0.00"
+    ],
+    "removed": []
+   }
   },
   "tcgbulk-peninsula-games": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "phxgl": {
    "fingerprint": [
@@ -2005,7 +2086,7 @@
     "30¢",
     "50¢"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "pikageek": {
    "fingerprint": [
@@ -2055,7 +2136,7 @@
     "$50000.00"
    ],
    "last_confirmed": "2026-10-20",
-   "changed_on": "2026-12-15",
+   "changed_on": "2026-12-21",
    "new_fingerprint": [
     "$0.00",
     "$0.00",
@@ -2064,24 +2145,23 @@
     "$1.00",
     "$1.00",
     "$1.00",
+    "$1.49",
     "$10.39",
-    "$102.95",
-    "$114.95",
+    "$106.25",
+    "$109.95",
     "$12.95",
-    "$124.95",
-    "$130.95",
+    "$14.95",
     "$14.95",
     "$14.95",
     "$147.75",
-    "$148.98",
     "$15.95",
     "$15.95",
     "$15.95",
-    "$15.95",
-    "$160.95",
-    "$19.95",
+    "$167.95",
+    "$169.95",
     "$20.00",
     "$229.95",
+    "$24.95",
     "$25.00",
     "$25.00",
     "$25.00",
@@ -2090,20 +2170,21 @@
     "$25.00",
     "$29.95",
     "$30.00",
-    "$315.50",
-    "$316.95",
-    "$36.95",
-    "$364.95",
-    "$394.25",
+    "$380.75",
+    "$39.95",
     "$40.95",
     "$489.75",
     "$5.00",
     "$5.00",
-    "$68.95",
-    "$81.95",
-    "$9.95",
-    "$9.95",
-    "$99.95"
+    "$50.00",
+    "$7.95",
+    "$76.95",
+    "$79.95",
+    "$8.95",
+    "$8.95",
+    "$80.95",
+    "$87.95",
+    "$9.95"
    ],
    "diff": {
     "added": [
@@ -2111,40 +2192,40 @@
      "$1.00",
      "$1.00",
      "$1.00",
+     "$1.49",
      "$10.39",
-     "$102.95",
-     "$114.95",
+     "$106.25",
+     "$109.95",
      "$12.95",
-     "$124.95",
-     "$130.95",
+     "$14.95",
      "$14.95",
      "$14.95",
      "$147.75",
-     "$148.98",
      "$15.95",
      "$15.95",
      "$15.95",
-     "$15.95",
-     "$160.95",
-     "$19.95",
+     "$167.95",
+     "$169.95",
      "$229.95",
+     "$24.95",
      "$25.00",
      "$25.00",
      "$25.00",
      "$25.00",
      "$29.95",
-     "$315.50",
-     "$316.95",
-     "$36.95",
-     "$364.95",
-     "$394.25",
+     "$380.75",
+     "$39.95",
      "$40.95",
      "$489.75",
-     "$68.95",
-     "$81.95",
-     "$9.95",
-     "$9.95",
-     "$99.95"
+     "$50.00",
+     "$7.95",
+     "$76.95",
+     "$79.95",
+     "$8.95",
+     "$8.95",
+     "$80.95",
+     "$87.95",
+     "$9.95"
     ],
     "removed": [
      "$1000.00",
@@ -2157,11 +2238,11 @@
   },
   "tcgbulk-pokeflip": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-pokehunter": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "pokeorder": {
    "fingerprint": [
@@ -2172,7 +2253,7 @@
     "$40.00",
     "$400.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "pokepals": {
    "fingerprint": [
@@ -2210,15 +2291,15 @@
     "£50.00",
     "£50.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-pokepalsuk": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-pokepursuittcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "poketon": {
    "fingerprint": [
@@ -2229,7 +2310,7 @@
     "5¢",
     "60¢"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "pokejeux": {
    "fingerprint": [
@@ -2252,23 +2333,23 @@
     "$50.00",
     "$8.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-poliwhirls-poke-palace-llc": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-poprocket": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-proudhontcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-starharvest": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-quesos-card-hut": {
    "mode": "api",
@@ -2291,35 +2372,35 @@
     "$90.00",
     "$99.99"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-rationalcards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-ravenwood-industries": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-rayscollectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-resqcards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-resqcards-eu": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-retailpal": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-safari-zone-collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-sallyfishcards": {
    "mode": "api",
@@ -2327,7 +2408,7 @@
   },
   "tcgbulk-scorchstash": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "sellyourpokemonbulk": {
    "fingerprint": [
@@ -2427,7 +2508,7 @@
     "$4.00",
     "$65.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "sellbulkhere": {
    "fingerprint": [
@@ -2823,23 +2904,23 @@
   },
   "tcgbulk-sellpokemoncom": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-sgb-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-shadowmewtwo": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-skilled-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-sleevethat": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "starcitygames": {
    "fingerprint": [
@@ -2934,19 +3015,19 @@
     "0.5000",
     "0.5000"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-staxxcollects": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-stead-ventures": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-superbigtcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tabletopvillage": {
    "fingerprint": [
@@ -2979,11 +3060,11 @@
     "$40.00",
     "$50.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-tacticiantrades": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tapsgames": {
    "fingerprint": [
@@ -3012,7 +3093,7 @@
   },
   "tcgbulk-tbmi": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-tbt-vending": {
    "mode": "api",
@@ -3022,15 +3103,15 @@
    "fingerprint": [
     "$0.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-division-151-collectibles": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-tcg-bulk-daddy": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulkkings": {
    "fingerprint": [
@@ -3172,7 +3253,7 @@
     "$8.50"
    ],
    "last_confirmed": "2026-12-08",
-   "changed_on": "2026-12-15",
+   "changed_on": "2026-12-21",
    "new_fingerprint": [
     "$0.00",
     "$0.00",
@@ -3224,13 +3305,12 @@
     "$10.00",
     "$10.00",
     "$10.00",
-    "$10.00",
     "$12.00",
     "$12.00",
     "$12.00",
     "$13.00",
     "$14.00",
-    "$15.00",
+    "$14.00",
     "$15.00",
     "$15.00",
     "$15.00",
@@ -3270,7 +3350,7 @@
     "$20.00",
     "$20.00",
     "$20.00",
-    "$20.00",
+    "$21.00",
     "$25.00",
     "$28.00",
     "$3.00",
@@ -3302,9 +3382,6 @@
     "$35.00",
     "$35.00",
     "$35.00",
-    "$35.00",
-    "$35.00",
-    "$35.00",
     "$4.00",
     "$4.00",
     "$4.00",
@@ -3314,6 +3391,10 @@
     "$45.00",
     "$45.00",
     "$45.00",
+    "$45.00",
+    "$45.00",
+    "$45.00",
+    "$5.00",
     "$5.00",
     "$5.00",
     "$5.00",
@@ -3378,6 +3459,7 @@
     "$6.00",
     "$60.00",
     "$60.00",
+    "$7.00",
     "$7.00",
     "$7.00",
     "$7.00",
@@ -3413,12 +3495,11 @@
      "$10.00",
      "$10.00",
      "$10.00",
-     "$10.00",
      "$12.00",
      "$12.00",
      "$13.00",
      "$14.00",
-     "$15.00",
+     "$14.00",
      "$15.00",
      "$15.00",
      "$15.00",
@@ -3441,7 +3522,7 @@
      "$20.00",
      "$20.00",
      "$20.00",
-     "$20.00",
+     "$21.00",
      "$25.00",
      "$28.00",
      "$3.00",
@@ -3463,15 +3544,16 @@
      "$35.00",
      "$35.00",
      "$35.00",
-     "$35.00",
-     "$35.00",
-     "$35.00",
      "$40.00",
      "$40.00",
      "$45.00",
      "$45.00",
      "$45.00",
      "$45.00",
+     "$45.00",
+     "$45.00",
+     "$45.00",
+     "$5.00",
      "$5.00",
      "$5.00",
      "$5.00",
@@ -3511,18 +3593,17 @@
      "$6.00",
      "$7.00",
      "$7.00",
-     "$7.00",
      "$8.50"
     ]
    }
   },
   "tcgbulk-tcg-park": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-tcgstorecom": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-tchsoppe": {
    "mode": "api",
@@ -3530,11 +3611,11 @@
   },
   "tcgbulk-terguytradingcards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-thatonecardshop": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "thebeardeddragongames": {
    "fingerprint": [
@@ -3590,11 +3671,11 @@
     "$8.00",
     "$80.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-the-card-and-game-store": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-the-card-corner": {
    "mode": "api",
@@ -3635,10 +3716,8 @@
     "$7.00"
    ],
    "last_confirmed": "2026-12-08",
-   "changed_on": "2026-12-15",
+   "changed_on": "2026-12-21",
    "new_fingerprint": [
-    "$0.01",
-    "$0.01",
     "$0.01",
     "$0.01",
     "$0.03",
@@ -3649,28 +3728,37 @@
     "$0.10",
     "$0.15",
     "$0.25",
-    "$0.25",
-    "$0.50",
-    "$0.50",
     "$0.75",
     "$0.75",
-    "$0.90",
-    "$0.90",
+    "$0.75",
+    "$0.75",
+    "$0.75",
     "$1.00",
     "$1.50",
     "$1.50",
-    "$1.50",
-    "$10.00",
     "$25.00",
-    "$5.00",
-    "$6.00",
-    "$7.00"
+    "$5.00"
    ],
    "diff": {
     "added": [
-     "$0.10"
+     "$0.10",
+     "$0.75",
+     "$0.75",
+     "$0.75"
     ],
-    "removed": []
+    "removed": [
+     "$0.01",
+     "$0.01",
+     "$0.25",
+     "$0.50",
+     "$0.50",
+     "$0.90",
+     "$0.90",
+     "$1.50",
+     "$10.00",
+     "$6.00",
+     "$7.00"
+    ]
    }
   },
   "tcgbulk-the-magic-vault": {
@@ -3688,11 +3776,11 @@
     "$6.00",
     "$7.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-the-monsters-art-gallery": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tnlgnashville": {
    "fingerprint": [
@@ -3750,7 +3838,7 @@
   },
   "tcgbulk-digitalstarship": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "thetcgemporium": {
    "fingerprint": [
@@ -3983,7 +4071,7 @@
   },
   "tcgbulk-mike": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-thedecalcaptain": {
    "mode": "api",
@@ -4065,11 +4153,11 @@
   },
   "tcgbulk-tinner10tin": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-top-cut-central": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "topcutcomics": {
    "fingerprint": [
@@ -4088,7 +4176,7 @@
     "$25.00",
     "$3.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tradingcardworld": {
    "fingerprint": [
@@ -4136,18 +4224,82 @@
     "$200.00",
     "$3.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-15",
+   "changed_on": "2026-12-21",
+   "new_fingerprint": [
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$0.50",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$150.00",
+    "$165.00",
+    "$165.00",
+    "$165.00",
+    "$165.00",
+    "$165.00",
+    "$165.00",
+    "$2.00",
+    "$2.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$200.00",
+    "$3.00"
+   ],
+   "diff": {
+    "added": [
+     "$200.00",
+     "$200.00",
+     "$200.00",
+     "$200.00",
+     "$200.00",
+     "$200.00"
+    ],
+    "removed": [
+     "$150.00",
+     "$150.00",
+     "$150.00",
+     "$150.00",
+     "$150.00",
+     "$150.00"
+    ]
+   }
   },
   "tcgbulk-b-white": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "trollandtoad": {
    "mode": "manual"
   },
   "tcgbulk-tsurugi-games": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "twintraders": {
    "fingerprint": [
@@ -4174,7 +4326,7 @@
     "£7.75"
    ],
    "last_confirmed": "2026-10-20",
-   "changed_on": "2026-12-15",
+   "changed_on": "2026-12-21",
    "new_fingerprint": [
     "£0.00",
     "£0.00",
@@ -4190,23 +4342,23 @@
     "£0.05",
     "£0.06",
     "£0.30",
+    "£11.94",
+    "£13.20",
     "£2.75",
     "£25.00",
     "£27.50",
     "£3.00",
     "£5.00",
-    "£5.75",
-    "£6.45",
-    "£8.89"
+    "£5.75"
    ],
    "diff": {
     "added": [
+     "£11.94",
+     "£13.20",
      "£2.75",
      "£25.00",
      "£27.50",
-     "£5.75",
-     "£6.45",
-     "£8.89"
+     "£5.75"
     ],
     "removed": [
      "£0.00",
@@ -4219,11 +4371,11 @@
   },
   "tcgbulk-twistedinfernocardsllc": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-unknown-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "unpackhits": {
    "fingerprint": [
@@ -4259,11 +4411,11 @@
     "$641.00",
     "$87.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-unpack-hits": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "untappedgames": {
    "fingerprint": [
@@ -4360,7 +4512,7 @@
     "$93.65"
    ],
    "last_confirmed": "2026-10-26",
-   "changed_on": "2026-12-15",
+   "changed_on": "2026-12-21",
    "new_fingerprint": [
     "$0.00",
     "$0.02",
@@ -4435,17 +4587,17 @@
     "$1.10",
     "$1.10",
     "$1.10",
-    "$10.62",
+    "$10.64",
     "$17.50",
     "$17.50",
     "$17.50",
     "$19.25",
     "$19.25",
     "$19.25",
-    "$41.85",
-    "$46.04",
+    "$42.15",
+    "$46.37",
     "$85.14",
-    "$9.65",
+    "$9.67",
     "$93.65"
    ],
    "diff": {
@@ -4475,7 +4627,7 @@
   },
   "tcgbulk-vaulted-cards-aus": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "vintageccg": {
    "fingerprint": [
@@ -4483,16 +4635,15 @@
     "€1.00",
     "€1.00"
    ],
-   "last_confirmed": "2026-12-08",
-   "fetch_error": "2026-12-15: HTTPError: HTTP Error 500: Internal Server Error"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-wildebeest-tcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-zemy-card-co": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "the-nugget-bridge-pokemon-bulk-submission-form": {
    "fingerprint": [
@@ -4510,7 +4661,7 @@
     "$1.00",
     "$1.00"
    ],
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-delusional-gaming": {
    "mode": "api",
@@ -4518,23 +4669,23 @@
   },
   "tcgbulk-hectaresgg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-collectgamingllc": {
    "mode": "api",
-   "last_confirmed": "2026-11-16"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-collectorsgamehubcom": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-fleurtcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-keepin-it-sleeved": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-gamefreak-enterprises-llc": {
    "mode": "api",
@@ -4542,7 +4693,7 @@
   },
   "tcgbulk-jenkietcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-leumas-card-craze": {
    "mode": "api",
@@ -4550,7 +4701,7 @@
   },
   "tcgbulk-dahntahn-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-ducxytcg": {
    "mode": "api",
@@ -4558,23 +4709,23 @@
   },
   "tcgbulk-the2aftonsllc": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-tortanktrades": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-buying-tcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-crucestcg": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-kentons-forge": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-lumi-pancakes": {
    "mode": "api",
@@ -4582,16 +4733,48 @@
   },
   "tcgbulk-solacido": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-thepaynegaming": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
   },
   "tcgbulk-rtw-cards": {
    "mode": "api",
-   "last_confirmed": "2026-12-15"
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-bulkx": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-collector-glory": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-defuzedtcg": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-ikasaya": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-mint-condition-tcg-llc": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-pokemoocanada": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-psyduck-label": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
+  },
+  "tcgbulk-the-card-foundry": {
+   "mode": "api",
+   "last_confirmed": "2026-12-21"
   }
  },
- "checked": "2026-12-15"
+ "checked": "2026-12-21"
 }

@@ -1,12 +1,12 @@
 {
   "_about": "US dollars per one unit of each currency (ECB reference rates via frankfurter.app).",
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "rates": {
-    "AUD": 0.648508,
-    "CAD": 0.693481,
-    "EUR": 1.075396,
-    "GBP": 1.287316,
-    "JPY": 0.006178,
-    "NZD": 0.536538
+    "AUD": 0.648256,
+    "CAD": 0.693866,
+    "EUR": 1.070698,
+    "GBP": 1.27856,
+    "JPY": 0.006187,
+    "NZD": 0.536625
   }
 }
