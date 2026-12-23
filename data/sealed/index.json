@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22",
- "prices_as_of": "2026-12-21T20:06:23+0000",
+ "generated": "2026-12-23",
+ "prices_as_of": "2026-12-22T20:05:36+0000",
  "source": "TCGplayer market prices via TCGCSV",
  "games": {
   "pokemon": {
@@ -9,7 +9,7 @@
   },
   "mtg": {
    "sets": 57,
-   "products": 369
+   "products": 368
   },
   "yugioh": {
    "sets": 76,
@@ -21,7 +21,7 @@
   },
   "onepiece": {
    "sets": 24,
-   "products": 85
+   "products": 86
   },
   "swu": {
    "sets": 11,
@@ -49,11 +49,11 @@
   },
   "unionarena": {
    "sets": 37,
-   "products": 76
+   "products": 78
   },
   "weiss": {
-   "sets": 57,
-   "products": 106
+   "sets": 58,
+   "products": 107
   }
  }
 }
