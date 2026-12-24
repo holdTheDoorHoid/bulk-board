@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23",
- "prices_as_of": "2026-12-22T20:05:36+0000",
+ "generated": "2026-12-24",
+ "prices_as_of": "2026-12-23T20:06:05+0000",
  "source": "TCGplayer market prices via TCGCSV",
  "games": {
   "pokemon": {
@@ -49,11 +49,11 @@
   },
   "unionarena": {
    "sets": 37,
-   "products": 78
+   "products": 79
   },
   "weiss": {
    "sets": 58,
-   "products": 107
+   "products": 106
   }
  }
 }
