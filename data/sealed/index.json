@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-30",
- "prices_as_of": "2026-12-29T20:06:10+0000",
+ "generated": "2026-12-31",
+ "prices_as_of": "2026-12-30T20:05:56+0000",
  "source": "TCGplayer market prices via TCGCSV",
  "games": {
   "pokemon": {
    "sets": 43,
-   "products": 979
+   "products": 981
   },
   "mtg": {
    "sets": 57,
-   "products": 368
+   "products": 369
   },
   "yugioh": {
    "sets": 76,
@@ -29,7 +29,7 @@
   },
   "riftbound": {
    "sets": 6,
-   "products": 26
+   "products": 25
   },
   "fab": {
    "sets": 22,
@@ -40,8 +40,8 @@
    "products": 97
   },
   "dbs": {
-   "sets": 16,
-   "products": 49
+   "sets": 17,
+   "products": 50
   },
   "gundam": {
    "sets": 8,
@@ -53,7 +53,7 @@
   },
   "weiss": {
    "sets": 58,
-   "products": 107
+   "products": 108
   }
  }
 }
